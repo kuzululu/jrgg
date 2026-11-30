@@ -96,7 +96,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center">Web Development</h3>
+            <h3 className="text-center fst-italic text-uppercase">Web Development</h3>
           </div>
         </div>
 
@@ -146,7 +146,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center">Networking &amp; Infrastructure</h3>
+            <h3 className="text-center fst-italic text-uppercase">Networking &amp; Infrastructure</h3>
           </div>
         </div><hr />
         
@@ -211,7 +211,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3>IT Systems &amp; Technical Support</h3>
+            <h3 className="text-center fst-italic text-uppercase">IT Systems &amp; Technical Support</h3>
           </div>
         </div><hr />
 
