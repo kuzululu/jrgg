@@ -69,7 +69,7 @@ const HomePage = () => {
          <div className="col-md-12 col-lg-12">
           <h3 className="text-center text-uppercase animate__animated animate__fadeIn animate__infinite infinite animate__slow">My Skills</h3> 
          </div> 
-        </div><hr></hr>
+        </div><hr />
 
          <div className="row"> 
           <div className="col-md-12 col-lg-12">
@@ -117,7 +117,7 @@ const HomePage = () => {
           <div className="col-md-12 col-lg-12">
            <h3>Networking & Infrastructure</h3>
           </div>
-        </div><hr>
+        </div><hr />
 
          <div className="row"> 
           <div className="col-md-6 col-lg-6">
