@@ -93,7 +93,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="tex-center" >Web Development</h3>
+            <h3 className="text-center">Web Development</h3>
           </div>
         </div>
 
@@ -160,6 +160,70 @@ const HomePage = () => {
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar
               skill="Cisco Switch Configuration"
+              percent={90}
+            />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="VLAN and Trunking"
+              percent={95}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Inter-VLAN Routing"
+              percent={95}
+            />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="DHCP Configuration"
+              percent={95}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Static Routing & OSPF"
+              percent={95}
+            />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="NAT/PAT and ACL"
+              percent={85}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Fortinet FortiGate"
+              percent={85}
+            />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="UniFi Network Administration"
+              percent={90}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Network Troubleshooting"
               percent={90}
             />
           </div>
