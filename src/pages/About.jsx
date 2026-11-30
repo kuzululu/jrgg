@@ -30,7 +30,8 @@ const AboutPage = () => {
             <h5 className="text-center text-uppercase">Freelance</h5>
             <h6><i className="fa-solid fa-code"></i> FrontEnd Web developer(HTML, CSS3, JS, BS5) </h6>
             <h6><i className="fa-solid fa-code"></i> ReactJS developer</h6>
-            <h6><i className="fa-solid fa-code"></i> PHP+MySQL, Laravel, CodeIgniter developer</h6><hr/>
+            <h6><i className="fa-solid fa-code"></i> PHP+MySQL, Laravel, CodeIgniter developer</h6>
+            <h6><i className="fa-solid fa-headset"></i> Enterprise Network Setup</h6><hr/>
             
             <h5 className="text-uppercase text-center">Current Work</h5>
             <h6><i className="fa-solid fa-headset"></i> IT techincal Support - Government Employee</h6>
