@@ -119,6 +119,15 @@ const HomePage = () => {
           </div>
         </div><hr>
 
+         <div className="row"> 
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar skill="Cisco Router Configuration" percent={90} />
+          </div>
+          <div className="col-md-6 col-lg-6">
+               <SkillProgressBar skill="Cisco Router Configuration" percent={90} />
+          </div>
+        </div>
+
       </div>
     </>
   );
