@@ -74,8 +74,20 @@ const AboutPage = () => {
                Networking
                 <ul>
                  <li>CCNA Training</li>
+                 <li>Cisco Router Configuration</li>
+                 <li>Cisco Switch Configuration</li>
+                 <li>VLAN and Trunking</li>
+                 <li>Inter-VLAN Routing</li>
+                 <li>DHCP Configuration</li>
+                 <li>Static Routing and OSPF</li>
+                 <li>NAT/PAT and ACL</li>
+                 <li>UniFi Network Administration</li>
+                 <li>Network Troubleshooting</li>
                 </ul>
               </li>
+              <li>Windows Administration</li>
+              <li>IT Infrastructure Support</li>
+              <li>System Deployment and Maintenance</li>
             </ul>
 
             </code>
@@ -98,4 +110,3 @@ const AboutPage = () => {
 }
 
 export default AboutPage
-
