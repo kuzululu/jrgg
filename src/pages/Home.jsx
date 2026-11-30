@@ -105,13 +105,13 @@ const HomePage = () => {
         </div>
       </div>
 
-      <div className="container-fluid text-light mb-5">
+      <div className="container-fluid text-light mb-4">
 
-        <div className="row mb-md-5 mb-lg-5 mb-2">
+        <div className="row mb-md-3 mb-lg-3 mb-2">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center text-uppercase animate__animated animate__fadeIn animate__infinite infinite animate__slow">
+            <h1 className="text-center text-uppercase animate__animated animate__fadeIn animate__infinite infinite animate__slow">
               My Skills
-            </h3>
+            </h1>
           </div>
         </div>
 
