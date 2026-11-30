@@ -184,7 +184,7 @@ const HomePage = () => {
             />
           </div>
         </div>
-
+        
         <div className="row">
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar skill="NAT/PAT and ACL" percent={85}
