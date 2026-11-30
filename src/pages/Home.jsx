@@ -105,7 +105,7 @@ const HomePage = () => {
         </div>
       </div>
 
-      <div className="container-fluid text-light mb-4">
+      <div className="container-fluid text-light>
 
         <div className="row mb-md-3 mb-lg-3 mb-2">
           <div className="col-md-12 col-lg-12">
