@@ -69,8 +69,14 @@ const HomePage = () => {
          <div className="col-md-12 col-lg-12">
           <h3 className="text-center text-uppercase animate__animated animate__fadeIn animate__infinite infinite animate__slow">My Skills</h3> 
          </div> 
-        </div>
+        </div><hr></hr>
 
+         <div className="row"> 
+          <div className="col-md-12 col-lg-12">
+           <h3>Networking & Infrastructure</h3>
+          </div>
+        </div><hr>
+          
         <div className="row">
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar skill="HTML" percent={100} />
@@ -106,6 +112,12 @@ const HomePage = () => {
                <SkillProgressBar skill="Laravel" percent={75} />
           </div>
         </div>
+
+        <div className="row"> 
+          <div className="col-md-12 col-lg-12">
+           <h3>Networking & Infrastructure</h3>
+          </div>
+        </div><hr>
 
       </div>
     </>
