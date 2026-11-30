@@ -191,7 +191,7 @@ const HomePage = () => {
 
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar
-              skill="Static Routing & OSPF"
+              skill="Static Routing &amp; OSPF"
               percent={95}
             />
           </div>
@@ -263,7 +263,7 @@ const HomePage = () => {
 
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar
-              skill="System Deployment & Maintenance"
+              skill="System Deployment &amp; Maintenance"
               percent={90}
             />
           </div>
