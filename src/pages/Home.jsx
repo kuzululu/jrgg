@@ -235,7 +235,8 @@ const HomePage = () => {
               skill="IT Systems and Technical Support"
               percent={90}
             />
-          </div><hr />
+          </div>
+        </div><hr />
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
