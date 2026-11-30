@@ -8,8 +8,7 @@ const TypingEffect = () =>{
   useEffect(() =>{
 
    typedInstance.current = new Typed(typedRef.current,{
-    strings: ["Hi There!", "I'm Jeff Ronald G. Gamasan", "Front-End Web developer and", "ReactJS Developer", "PHP+MySQL, Laravel, CodeIgniter Developer", "Networking and Infrastructure", "IT Systems and Technical Support
-"],
+    strings: ["Hi There!", "I'm Jeff Ronald G. Gamasan", "Front-End Web developer and", "ReactJS Developer", "PHP+MySQL, Laravel, CodeIgniter Developer", "Networking and Infrastructure", "IT Systems and Technical Support"],
     typeSpeed: 50,
     backSpeed: 10,
     loop: true
