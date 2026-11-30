@@ -205,37 +205,6 @@ const HomePage = () => {
             />
           </div>
         </div><hr />
-        
-        <div className="row">
-          <div className="col-md-12 col-lg-12">
-            <SkillProgressBar skill="IT Systems and Technical Support" percent={90}
-            />
-          </div>
-        </div><hr />
-
-        <div className="row">
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Hardware and Software Troubleshooting" percent={95}
-            />
-          </div>
-
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Windows Administration" percent={85}
-            />
-          </div>
-        </div>
-
-        <div className="row">
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="IT Infrastructure Support" percent={95}
-            />
-          </div>
-
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="System Deployment and Maintenance" percent={90}
-            />
-          </div>
-        </div>
 
       </div>
 
