@@ -1,6 +1,3 @@
-import { useEffect, useRef, useState } from "react"
-import { Link } from "react-router-dom"
-
 import { Helmet } from "react-helmet-async"
 import SkillProgressBar from "../shared/components/SkillProgresBar"
 import HomeBanner from "../shared/components/BannerHome"
@@ -24,13 +21,15 @@ const HomePage = () => {
           <div className="col-md-8 col-lg-8 mb-md-0 mb-lg-0 mb-4">
 
             <h4 className="text-center">
-              Freelance Web Developer | Responsive, Fast &amp; Affordable Websites
+              Freelance Web Developer &amp; Network Specialist | Responsive Websites, Reliable Networks
             </h4>
 
             <p className="home-intro">
               Hi! I’m a passionate freelance web developer with strong experience
               in building responsive, user-friendly websites using the latest
-              web technologies. I specialize in:
+              web technologies. I also design, configure, and maintain reliable
+              network and IT infrastructure setups for offices and growing
+              businesses. I specialize in:
             </p>
 
             <code className="about-me-list text-light fw-bolder">
@@ -55,6 +54,24 @@ const HomePage = () => {
                   Comprehensive skills in <span>ReactJS</span> for dynamic,
                   fast-loading UIs
                 </li>
+
+                <li>
+                  <span className="fw-bolder">Networking:</span>
+                  Cisco Router and Switch Configuration, VLAN and Trunking,
+                  Inter-VLAN Routing, OSPF, NAT/PAT and ACL
+                </li>
+
+                <li>
+                  <span className="fw-bolder">Network Security:</span>
+                  Fortinet FortiGate firewall setup and maintenance,
+                  UniFi network administration
+                </li>
+
+                <li>
+                  <span className="fw-bolder">IT Infrastructure:</span>
+                  Windows administration, system deployment and maintenance,
+                  hardware and software troubleshooting
+                </li>
               </ul>
             </code>
 
@@ -66,8 +83,16 @@ const HomePage = () => {
               solutions tailored to your needs.
             </p>
 
+            <p className="home-intro">
+              Beyond the web, I set up enterprise-style networks that are
+              secure, organized, and built to grow with your business, from
+              VLAN segmentation and routing to firewall policies and
+              wireless coverage.
+            </p>
+
             <p className="home-outro">
-              Let’s bring your ideas to life with clean code and modern design!
+              Let’s bring your ideas to life with clean code, modern design,
+              and a network you can depend on!
             </p>
 
           </div>
@@ -96,7 +121,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center fst-italic text-uppercase">Web Development</h3>
+            <h3 className="text-center">Web Development</h3>
           </div>
         </div>
 
@@ -146,7 +171,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center fst-italic text-uppercase">Networking &amp; Infrastructure</h3>
+            <h3 className="text-center">Networking &amp; Infrastructure</h3>
           </div>
         </div><hr />
         
@@ -156,86 +181,75 @@ const HomePage = () => {
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Cisco Switch Configuration" percent={90}
-            />
+            <SkillProgressBar skill="Cisco Switch Configuration" percent={90} />
           </div>
         </div>
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="VLAN and Trunking" percent={95}
-            />
+            <SkillProgressBar skill="VLAN and Trunking" percent={95} />
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Inter-VLAN Routing" percent={95}
-            />
+            <SkillProgressBar skill="Inter-VLAN Routing" percent={95} />
           </div>
         </div>
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="DHCP Configuration" percent={95}
-            />
+            <SkillProgressBar skill="DHCP Configuration" percent={95} />
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Static Routing and OSPF" percent={95}
-            />
-          </div>
-        </div>
-        
-        <div className="row">
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="NAT/PAT and ACL" percent={85}
-            />
-          </div>
-
-          <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Fortinet FortiGate" percent={85}
-            />
+            <SkillProgressBar skill="Static Routing and OSPF" percent={95} />
           </div>
         </div>
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="UniFi Network Administration" percent={90}
-            />
+            <SkillProgressBar skill="NAT/PAT and ACL" percent={85} />
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Network Troubleshooting" percent={90}
-            />
+            <SkillProgressBar skill="Fortinet FortiGate" percent={85} />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar skill="UniFi Network Administration" percent={90} />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar skill="Network Troubleshooting" percent={90} />
           </div>
         </div><hr />
+
+        {/* IT Systems & Technical Support */}
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3 className="text-center fst-italic text-uppercase">IT Systems &amp; Technical Support</h3>
+            <h3 className="text-center">IT Systems &amp; Technical Support</h3>
           </div>
         </div><hr />
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Hardware and Software Troubleshooting" percent={95}
-            />
+            <SkillProgressBar skill="Hardware and Software Troubleshooting" percent={95} />
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="Windows Administration" percent={85}
-            />
+            <SkillProgressBar skill="Windows Administration" percent={85} />
           </div>
         </div>
 
         <div className="row">
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="IT Infrastructure Support" percent={95}
-            />
+            <SkillProgressBar skill="IT Infrastructure Support" percent={95} />
           </div>
 
           <div className="col-md-6 col-lg-6">
-            <SkillProgressBar skill="System Deployment and Maintenance" percent={90}
-            />
+            <SkillProgressBar skill="System Deployment and Maintenance" percent={90} />
           </div>
         </div>
 
