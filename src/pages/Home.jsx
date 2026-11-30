@@ -1,4 +1,3 @@
-
 import { Helmet } from "react-helmet-async"
 import SkillProgressBar from "../shared/components/SkillProgresBar"
 import HomeBanner from "../shared/components/BannerHome"
@@ -94,7 +93,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3>Web Development</h3>
+            <h3 className="tex-center" >Web Development</h3>
           </div>
         </div>
 
@@ -144,7 +143,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3>Networking &amp; Infrastructure</h3>
+            <h3 className="text-center">Networking &amp; Infrastructure</h3>
           </div>
         </div>
 
