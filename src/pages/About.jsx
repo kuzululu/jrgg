@@ -48,6 +48,9 @@ const AboutPage = () => {
           <p className="about-me pt-5">
             Hi, I'm Jeff Ronald Gamasan from the Philippines, a web developer and network administrator with over 11 years of hands-on experience in web development. From 2015 to 2020, I worked as an IT Instructor, where I had the privilege of teaching various areas in Information Technology — particularly focusing on frontend web development. Since then, I have spent 6 years as an IT Technical Support and Network Administrator, handling technical support, systems, and network maintenance, and I have built solid experience in enterprise network setup. I have also completed Cisco training and currently I'm preparing for the CCNA certification exam. Today, I continue to share my knowledge and skills as a part-time Computer Science Professor and Instructor at a private school in Las Piñas.</p>
 
+          <p className="about-me">
+            Beyond the classroom and the server room, I am also a TESDA-certified professional. I hold the Trainers Methodology Level I (TM-1) and the National Certificate II (NC II) in Computer Systems Servicing, and I am a certified National TVET Trainer (NTTC) and TESDA Trainer for Computer Systems Servicing NC II. I am now awaiting my loading as a TESDA Assessor, so I can help certify the next generation of IT technicians.</p>
+
            <p className="about-me">Although I have years of experience, I humbly consider myself a lifelong learner. As a web developer and network professional, I treat myself as a newbie every day — always open to learning new things and improving my craft. I believe that staying grounded and constantly curious is key to growing in this ever-evolving field.
 
             I’m now looking to take on freelance opportunities, especially in frontend web development and network setup, to further enhance my skills and work on real-world projects. My current skill set includes:</p>
