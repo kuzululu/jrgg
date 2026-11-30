@@ -137,7 +137,7 @@ const HomePage = () => {
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar skill="Laravel" percent={75} />
           </div>
-        </div>
+        </div><hr />
 
         {/* Networking & Infrastructure */}
 
@@ -224,6 +224,46 @@ const HomePage = () => {
           <div className="col-md-6 col-lg-6">
             <SkillProgressBar
               skill="Network Troubleshooting"
+              percent={90}
+            />
+          </div>
+        </div><hr />
+        
+        <div className="row">
+          <div className="col-md-12 col-lg-12">
+            <SkillProgressBar
+              skill="IT Systems &amp; Technical Support"
+              percent={90}
+            />
+          </div><hr />
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Hardware &amp; Software Troubleshooting"
+              percent={95}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="Windows Administration"
+              percent={85}
+            />
+          </div>
+        </div>
+
+        <div className="row">
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="IT Infrastructure Support"
+              percent={95}
+            />
+          </div>
+
+          <div className="col-md-6 col-lg-6">
+            <SkillProgressBar
+              skill="System Deployment & Maintenance"
               percent={90}
             />
           </div>
