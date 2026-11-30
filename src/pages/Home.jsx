@@ -22,7 +22,7 @@ const HomePage = () => {
           <div className="col-md-8 col-lg-8 mb-md-0 mb-lg-0 mb-4">
 
             <h4 className="text-center">
-              Freelance Web Developer | Responsive, Fast & Affordable Websites
+              Freelance Web Developer | Responsive, Fast &amp; Affordable Websites
             </h4>
 
             <p className="home-intro">
@@ -144,7 +144,7 @@ const HomePage = () => {
 
         <div className="row">
           <div className="col-md-12 col-lg-12">
-            <h3>Networking & Infrastructure</h3>
+            <h3>Networking &amp; Infrastructure</h3>
           </div>
         </div>
 
