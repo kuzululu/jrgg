@@ -1,3 +1,6 @@
+import { useEffect, useRef, useState } from "react"
+import { Link } from "react-router-dom"
+
 import { Helmet } from "react-helmet-async"
 import SkillProgressBar from "../shared/components/SkillProgresBar"
 import HomeBanner from "../shared/components/BannerHome"
