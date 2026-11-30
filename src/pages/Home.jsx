@@ -212,7 +212,6 @@ const HomePage = () => {
         <div className="row">
           <div className="col-md-12 col-lg-12">
             <h3>IT Systems &amp; Technical Support</h3>
-            />
           </div>
         </div><hr />
 
